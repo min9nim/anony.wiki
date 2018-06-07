@@ -1,13 +1,14 @@
 # talkplace
 
-#### 설치
+### 설치
 ```
 ~ $ git clone https://github.com/min9nim/talkplace.git
 ~ $ cd talkplace
 ~/talkplace $ npm install
 ```
+<br>
 
-#### 개발모드 시작
+### 개발모드 시작
 
 ```
 ~/talkplace $ npm run dev-server
@@ -21,7 +22,7 @@ forever를 이용해 데몬으로 실행하려면 아래와 같이 한다
 ```
 
 
-#### 운영모드 시작
+### 운영모드 시작
 
 ```
 ~/talkplace $ npm start
