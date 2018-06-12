@@ -1,4 +1,4 @@
-#### 자꾸 헤깔리니까 기억해 두기
+#### 이게 그렇게 헤깔리더라 ㅠ
 
 - immutable
   - filter
@@ -7,3 +7,4 @@
 - mutable
   - splice
   - forEach
+  - reverse
