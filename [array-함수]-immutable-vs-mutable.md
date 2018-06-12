@@ -8,3 +8,4 @@
   - splice
   - forEach
   - reverse
+  - sort
