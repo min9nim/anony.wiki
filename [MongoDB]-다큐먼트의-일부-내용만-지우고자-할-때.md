@@ -1,4 +1,4 @@
-아래와 같이 다큐먼트의 복사본을 만들어서 처리하려고 하면 난리남
+몽고디비에서 가져온 다큐먼트 내용 중 일부를 지우고 클라이언트로 내려주고자 할 경우, 아래와 같이 다큐먼트의 복사본을 만들어서 처리하려고 하면 난리남
 ```javascript
 function maskPost(post){
     return Object.assign({}, post, {
