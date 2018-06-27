@@ -9,3 +9,5 @@
   - forEach
   - reverse
   - sort
+  - push
+  - pop
