@@ -1,8 +1,8 @@
 #### 요건
 - [Concept](https://github.com/min9nim/anony/wiki/Concept)
-- [1차 기능 요건](https://github.com/min9nim/anony/wiki/1차-기능-요건)
-- [2차 기능 요건](https://github.com/min9nim/anony/wiki/2차-기능-요건)
-- [3차 기능 요건](https://github.com/min9nim/anony/wiki/3차-기능-요건)
+- [1차 기능 요건](https://github.com/min9nim/anony/wiki/1차-기능요건)
+- [2차 기능 요건](https://github.com/min9nim/anony/wiki/2차-기능요건)
+- [3차 기능 요건](https://github.com/min9nim/anony/wiki/3차-기능요건)
 
 #### 관리
 - [RESTful API 명세](https://github.com/min9nim/anony/wiki/RESTful-API-명세)
