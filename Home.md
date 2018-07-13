@@ -10,7 +10,6 @@ Login or signup does not require and collect any personal information from you
 - If you check private, the article is not exposed on the list. You can only access the URL directly. If you need to access it again, please keep the post URL separately.
 - If you check markdown, you can use markdown syntax
 - If you check comment, you can get comments of others
-<br>
 
 #### 3. http://ioiooi.xyz/ {new group name}
 New conversation space is created automatically when you access as above
