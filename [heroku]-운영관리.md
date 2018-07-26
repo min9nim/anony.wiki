@@ -1,17 +1,20 @@
-#### ec2 => heroku 이관시 발생한 오류사항
+### ec2 => heroku 이관시 발생한 오류사항
 1. dbConfig.js 파일 위치
 1. npm start 스크립트
 1. key.pem 못찾는 문제
+<br>
 
-#### 주소
+### 주소
 https://an0ny.herokuapp.com
+<br>
 
-#### 로그확인
+### 로그확인
 ```
 heroku logs --tail
 ```
+<br>
 
-#### 운영배포
+### 운영배포
 ```
 npm run prod-build
 git add *
@@ -25,8 +28,4 @@ dev 브랜치에서 위 절차를 한방에
 ```
 npm run prod-deploy
 ```
-
-
-#### 몽고디비 호스팅
-mlab.com
-keating / alsrn12#$
+<br>
