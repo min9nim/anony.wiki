@@ -10,7 +10,7 @@
 - [주요 오픈소스 사용 현황](https://github.com/min9nim/anony/wiki/주요-오픈소스-사용-현황)
 - [개발환경 세팅](https://github.com/min9nim/anony/wiki/개발환경-세팅)
 - [운영 서비스 관리](https://github.com/min9nim/anony/wiki/운영-서비스-관리)
-- [[heroku]-운영관리](https://github.com/min9nim/anony/wiki/[heroku]-운영관리)
+- [[heroku] 운영관리](https://github.com/min9nim/anony/wiki/[heroku]-운영관리)
 
 #### 참고사항
 - [[array 함수] immutable vs mutable](https://github.com/min9nim/anony/wiki/%5Barray-%ED%95%A8%EC%88%98%5D-immutable-vs-mutable)
