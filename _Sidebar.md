@@ -12,7 +12,7 @@
 - [운영 서비스 관리](https://github.com/min9nim/anony/wiki/운영-서비스-관리)
 - [[heroku] 운영관리](https://github.com/min9nim/anony/wiki/[heroku]-운영관리)
 - [아이콘사용](https://github.com/min9nim/anony/wiki/아이콘-사용)
-- [아이콘사용](https://github.com/min9nim/anony/wiki/구글클라우드-호스팅-관리)
+- [구글클라우드 호스팅](https://github.com/min9nim/anony/wiki/구글클라우드-호스팅-관리)
 
 #### 참고사항
 - [[array 함수] immutable vs mutable](https://github.com/min9nim/anony/wiki/%5Barray-%ED%95%A8%EC%88%98%5D-immutable-vs-mutable)
