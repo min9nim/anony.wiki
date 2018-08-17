@@ -21,5 +21,6 @@
 - [코딩하면서 알게 된 내용들](https://github.com/min9nim/anony/wiki/코딩하면서-알게-된-내용들)
 - [클라우드 IDE 비교](https://github.com/min9nim/anony/wiki/클라우드-IDE-비교)
 - [module dependency](https://github.com/min9nim/anony/wiki/module-dependency-chart)
+- [리액트 컴포넌트간 의존성](https://github.com/min9nim/anony/wiki/리액트-컴포넌트간-의존성)
 
 
