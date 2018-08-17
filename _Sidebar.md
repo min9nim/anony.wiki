@@ -20,5 +20,6 @@
 - [[vscode] js 파일에서 ts 유효성 검사 설정 해제 하는 방법](https://github.com/min9nim/anony/wiki/[vscode]-js-파일에서-ts-유효성-검사-설정-해제-하는-방법)
 - [코딩하면서 알게 된 내용들](https://github.com/min9nim/anony/wiki/코딩하면서-알게-된-내용들)
 - [클라우드 IDE 비교](https://github.com/min9nim/anony/wiki/클라우드-IDE-비교)
+- [module dependency](https://github.com/min9nim/anony/wiki/module-dependency-chart)
 
 
