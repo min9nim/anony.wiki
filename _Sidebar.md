@@ -13,6 +13,7 @@
 - [[heroku] 운영관리](https://github.com/min9nim/anony/wiki/[heroku]-운영관리)
 - [아이콘사용](https://github.com/min9nim/anony/wiki/아이콘-사용)
 - [[GCP] 운영관리](https://github.com/min9nim/anony/wiki/구글클라우드-호스팅-관리)
+- [History](https://github.com/min9nim/anony/wiki/History)
 
 #### 참고사항
 - [[MongoDB] 다큐먼트의 일부 내용만 지우고자 할 때](https://github.com/min9nim/anony/wiki/[MongoDB]-다큐먼트의-일부-내용만-지우고자-할-때)
